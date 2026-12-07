@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+*.jar
+*.log
+*.zip
+mclocal.json
+eula.txt
+server.properties
+world/
+world_*/
+logs/
+plugins/
+mods/

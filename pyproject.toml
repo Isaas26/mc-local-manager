@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mc-local-manager"
+version = "0.1.0"
+description = "A small local launcher for Minecraft Java Edition servers"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "Project contributors"}]
+keywords = ["minecraft", "server", "launcher"]
+
+[project.scripts]
+mclocal = "mc_local_manager.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
